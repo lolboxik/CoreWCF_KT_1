@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lolboxik\\source\\repos\\CoreWCF_KT_1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{960F060B-0915-4157-AC65-DF21146EEF3E}|CoreWcfDemo.Client.Http\\CoreWcfDemo.Client.Http.csproj|c:\\users\\lolboxik\\source\\repos\\corewcf_kt_1\\corewcfdemo.client.http\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{960F060B-0915-4157-AC65-DF21146EEF3E}|CoreWcfDemo.Client.Http\\CoreWcfDemo.Client.Http.csproj|solutionrelative:corewcfdemo.client.http\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77F536D5-C0CD-45C9-8D0C-CD133F4564CB}|CoreWcfDemo.Client.Tcp\\CoreWcfDemo.Client.Tcp.csproj|c:\\users\\lolboxik\\source\\repos\\corewcf_kt_1\\corewcfdemo.client.tcp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77F536D5-C0CD-45C9-8D0C-CD133F4564CB}|CoreWcfDemo.Client.Tcp\\CoreWcfDemo.Client.Tcp.csproj|solutionrelative:corewcfdemo.client.tcp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C869C20D-D926-4392-88A9-7A818EC5840F}|CoreWCF_KT_1\\CoreWcfDemo.csproj|c:\\users\\lolboxik\\source\\repos\\corewcf_kt_1\\corewcf_kt_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C869C20D-D926-4392-88A9-7A818EC5840F}|CoreWCF_KT_1\\CoreWcfDemo.csproj|solutionrelative:corewcf_kt_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lolboxik\\source\\repos\\CoreWCF_KT_1\\CoreWcfDemo.Client.Http\\Program.cs",
+              "RelativeDocumentMoniker": "CoreWcfDemo.Client.Http\\Program.cs",
+              "ToolTip": "C:\\Users\\lolboxik\\source\\repos\\CoreWCF_KT_1\\CoreWcfDemo.Client.Http\\Program.cs",
+              "RelativeToolTip": "CoreWcfDemo.Client.Http\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAA4wDsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T18:23:53.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lolboxik\\source\\repos\\CoreWCF_KT_1\\CoreWCF_KT_1\\Program.cs",
+              "RelativeDocumentMoniker": "CoreWCF_KT_1\\Program.cs",
+              "ToolTip": "C:\\Users\\lolboxik\\source\\repos\\CoreWCF_KT_1\\CoreWCF_KT_1\\Program.cs",
+              "RelativeToolTip": "CoreWCF_KT_1\\Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAqwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T18:20:32.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lolboxik\\source\\repos\\CoreWCF_KT_1\\CoreWcfDemo.Client.Tcp\\Program.cs",
+              "RelativeDocumentMoniker": "CoreWcfDemo.Client.Tcp\\Program.cs",
+              "ToolTip": "C:\\Users\\lolboxik\\source\\repos\\CoreWCF_KT_1\\CoreWcfDemo.Client.Tcp\\Program.cs",
+              "RelativeToolTip": "CoreWcfDemo.Client.Tcp\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB8AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T18:03:21.793Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

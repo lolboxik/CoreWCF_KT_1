@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "Новый профиль",
+    "Projects": [
+      {
+        "Path": "CoreWCF_KT_1\\CoreWcfDemo.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "CoreWcfDemo.Client.Http\\CoreWcfDemo.Client.Http.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "CoreWcfDemo.Client.Tcp\\CoreWcfDemo.Client.Tcp.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
