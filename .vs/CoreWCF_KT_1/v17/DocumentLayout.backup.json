@@ -32,7 +32,7 @@
               "RelativeDocumentMoniker": "CoreWcfDemo.Client.Http\\Program.cs",
               "ToolTip": "C:\\Users\\lolboxik\\source\\repos\\CoreWCF_KT_1\\CoreWcfDemo.Client.Http\\Program.cs",
               "RelativeToolTip": "CoreWcfDemo.Client.Http\\Program.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAAA4wDQAAAAuAAAAAAAAAA==",
+              "ViewState": "AgIAAB0AAAAAAAAAAAA8wDsAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-18T18:23:53.622Z",
               "EditorCaption": ""
@@ -47,8 +47,7 @@
               "RelativeToolTip": "CoreWCF_KT_1\\Program.cs",
               "ViewState": "AgIAABkAAAAAAAAAAAAqwA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-18T18:20:32.489Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-18T18:20:32.489Z"
             },
             {
               "$type": "Document",
@@ -60,8 +59,7 @@
               "RelativeToolTip": "CoreWcfDemo.Client.Tcp\\Program.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAB8AAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-18T18:03:21.793Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-18T18:03:21.793Z"
             }
           ]
         }
